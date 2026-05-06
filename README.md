@@ -44,7 +44,9 @@ The dataset contains:
 
 # 📊 Dashboard Preview
 
-![Dashboard Preview](dashboard/dashboard_screenshot.png)
+![Dashboard Preview](# 📊 Dashboard Preview
+
+![Dashboard Preview](DASHBOARD.png))
 
 ---
 
